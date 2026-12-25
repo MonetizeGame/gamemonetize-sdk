@@ -1,0 +1,28 @@
+{
+  "name": "gamemonetize-sdk",
+  "version": "1.0.0",
+  "description": "GameMonetize.com ads for HTML5 games: video ads and rewarded ads with a promise API, plus a Phaser 3 plugin.",
+  "keywords": ["gamemonetize", "html5 games", "ads", "rewarded ads", "monetization", "phaser", "phaser3", "game ads", "ima"],
+  "homepage": "https://github.com/MonetizeGame/gamemonetize-sdk#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/MonetizeGame/gamemonetize-sdk.git" },
+  "bugs": { "url": "https://github.com/MonetizeGame/gamemonetize-sdk/issues" },
+  "license": "MIT",
+  "author": "GameMonetize.com (https://gamemonetize.com)",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": { "types": "./src/index.d.ts", "import": "./dist/index.mjs", "require": "./dist/index.cjs" },
+    "./phaser": { "types": "./src/phaser.d.ts", "import": "./dist/phaser.mjs", "require": "./dist/phaser.cjs" },
+    "./package.json": "./package.json"
+  },
+  "unpkg": "./dist/gamemonetize.min.js",
+  "jsdelivr": "./dist/gamemonetize.min.js",
+  "files": ["dist", "src/index.d.ts", "src/phaser.d.ts", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "peerDependencies": { "phaser": "^3.60.0" },
+  "peerDependenciesMeta": { "phaser": { "optional": true } },
+  "scripts": { "build": "node build.mjs", "prepublishOnly": "node build.mjs" },
+  "devDependencies": { "esbuild": "^0.24.0" }
+}
